@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 430" width="100%" role="img" aria-label="Before and after comparison: Generic AI Derja vs derja-tn-skill">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+    </style>
+  </defs>
+
+  <!-- Left Card: Generic AI Derja -->
+  <rect x="16" y="16" width="522" height="398" rx="16" fill="#F4F4EE" stroke="#D2D4C8" stroke-width="1.5"/>
+
+  <!-- Left Header -->
+  <rect x="44" y="44" width="166" height="28" rx="14" fill="#F9E3E1" stroke="#DFA7A2" stroke-width="1"/>
+  <text x="127" y="62" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" letter-spacing="0.08em" fill="#9E332C">GENERIC AI DERJA</text>
+  <text x="510" y="62" text-anchor="end" class="mono" font-size="11" font-weight="600" letter-spacing="0.06em" fill="#777A6E">UNVERIFIED SLOP</text>
+
+  <!-- Left Body Quote -->
+  <text x="44" y="124" class="sans" font-size="20" font-weight="600" fill="#232922">“Ahla bikom fi video jdid —</text>
+  <text x="44" y="158" class="sans" font-size="20" font-weight="600" fill="#232922">
+    <tspan fill="#A63A3A" text-decoration="underline">dilwa2ti</tspan>
+    <tspan> bech na7kiw 3la kifech</tspan>
+  </text>
+  <text x="44" y="192" class="sans" font-size="20" font-weight="600" fill="#232922">
+    <tspan>t-7assen el-reels </tspan>
+    <tspan fill="#A63A3A" text-decoration="underline">dyal-ek</tspan>
+    <tspan>.”</tspan>
+  </text>
+
+  <text x="44" y="242" class="sans" font-size="13.5" fill="#5D6156">Slow greeting preamble + pan-Arab dialect bleed + zero visual direction.</text>
+
+  <!-- Left Divider -->
+  <line x1="44" y1="292" x2="510" y2="292" stroke="#DCDED2" stroke-width="1"/>
+
+  <!-- Left Annotation Chips -->
+  <text x="44" y="322" class="mono" font-size="11" font-weight="700" letter-spacing="0.08em" fill="#9E332C">FAILURE MODES</text>
+
+  <rect x="44" y="338" width="116" height="32" rx="8" fill="#EBECE3" stroke="#D3D5C9" stroke-width="1"/>
+  <text x="102" y="358" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#474A41">Greeting fluff</text>
+
+  <rect x="170" y="338" width="196" height="32" rx="8" fill="#F9E3E1" stroke="#DFA7A2" stroke-width="1"/>
+  <text x="268" y="358" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#8E2E27">Egyptian &amp; Moroccan leak</text>
+
+  <rect x="376" y="338" width="132" height="32" rx="8" fill="#EBECE3" stroke="#D3D5C9" stroke-width="1"/>
+  <text x="442" y="358" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#474A41">Zero visual hook</text>
+
+  <!-- Center Arrow Bridge -->
+  <circle cx="560" cy="215" r="20" fill="#F4CE14" stroke="#182217" stroke-width="2"/>
+  <path d="M552 215 H567 M562 209 L568 215 L562 221" fill="none" stroke="#182217" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Right Card: derja-tn-skill -->
+  <rect x="582" y="16" width="522" height="398" rx="16" fill="#182217" stroke="#3B5237" stroke-width="1.5"/>
+
+  <!-- Right Header -->
+  <rect x="610" y="44" width="144" height="28" rx="14" fill="#F4CE14"/>
+  <text x="682" y="62" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" letter-spacing="0.08em" fill="#141D14">DERJA-TN-SKILL</text>
+  <text x="1076" y="62" text-anchor="end" class="mono" font-size="11" font-weight="600" letter-spacing="0.06em" fill="#95B869">0–3s HOOK LOCK</text>
+
+  <!-- Right Body Beat -->
+  <text x="610" y="114" class="mono" font-size="13.5" font-weight="600" fill="#95B869">[Visual: phone drops flat on desk]</text>
+
+  <rect x="610" y="132" width="44" height="24" rx="6" fill="#2A3C27" stroke="#6F8E47" stroke-width="1"/>
+  <text x="632" y="148" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#F4CE14">OST</text>
+  <text x="664" y="149" class="sans" font-size="18.5" font-weight="700" fill="#F4CE14">3 seconds = dead reel</text>
+
+  <text x="610" y="186" class="mono" font-size="12" font-weight="700" fill="#95B869">SPOKEN</text>
+  <text x="610" y="214" class="sans" font-size="19" font-weight="600" fill="#F4F4EE">Ki t7ot reel jdid w ya7bes fi 200 views /</text>
+  <text x="610" y="244" class="sans" font-size="19" font-weight="600" fill="#F4F4EE">el mochkla mouch fel algorithme.</text>
+
+  <!-- Right Divider -->
+  <line x1="610" y1="292" x2="1076" y2="292" stroke="#2D3E2B" stroke-width="1"/>
+
+  <!-- Right Annotation Chips -->
+  <text x="610" y="322" class="mono" font-size="11" font-weight="700" letter-spacing="0.08em" fill="#F4CE14">VERIFIED MECHANICS</text>
+
+  <rect x="610" y="338" width="124" height="32" rx="8" fill="#233321" stroke="#6F8E47" stroke-width="1"/>
+  <text x="672" y="358" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#E8F0DD">3-channel beat</text>
+
+  <rect x="744" y="338" width="184" height="32" rx="8" fill="#233321" stroke="#6F8E47" stroke-width="1"/>
+  <text x="836" y="358" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#E8F0DD">Native Tunisian Arabizi</text>
+
+  <rect x="938" y="338" width="102" height="32" rx="8" fill="#F4CE14"/>
+  <text x="989" y="358" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#141D14">Zero drift</text>
+</svg>
