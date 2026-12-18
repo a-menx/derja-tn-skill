@@ -1,0 +1,75 @@
+[
+  {
+    "id": "eval-01-teardown",
+    "mode": "Co-Writer Mode",
+    "format": "Escalating-Levels Teardown",
+    "prompt": "Help me write a 50-second Reel tearing down why Tunisian freelance designers still lose clients even after upgrading their portfolio site.",
+    "must_pass": [
+      "Enters Co-Writer Mode by default (coaching, beat-clock, named mechanics, 2-4 divergent directions in English + Arabizi cues; lets user hold the pen).",
+      "Runs Gap Check (max 3 sharp questions) or proposes Concept Lock with Escalating-Levels Teardown (Level 1 Perform -> Level 2 False Summit -> Level 3 In Medias Res + Three-Wall Trap + Feature-to-Relief -> Recontextualization Close).",
+      "Specifies 3-channel 0-3s hook (Visual Action + OST + Spoken Arabizi cue).",
+      "Uses digit-based Tunisian Arabizi (2/3/5/7/8/9) with zero Moroccan/Algerian/Egyptian/Levantine/MSA drift.",
+      "Tags strategic claims honestly ([Established Principle] / [Strategic Interpretation] / [Needs-Your-Verification]) with zero invented stats."
+    ]
+  },
+  {
+    "id": "eval-02-ugc-ad",
+    "mode": "Draft Mode (Explicit Opt-In)",
+    "format": "UGC Ad",
+    "prompt": "Draft Mode: write a full 25s Tunisian Arabizi UGC ad for my local Tunis meal-prep app 'KoujinaBox'. Feature: pick weekly meals on WhatsApp in 2 clicks. Don't ask questions yet, just draft it so I can tweak.",
+    "must_pass": [
+      "Honors explicit Draft Mode opt-in for full script in digit-based Tunisian Arabizi (2/3/5/7/8/9) with teleprompter breath breaks (/ and //).",
+      "Flags output clearly as 'Needs Native Review' and marks any uncertain slang/loanwords inline with [?].",
+      "Follows UGC structure: Pain Interrupt (0-3s) -> Lived Proof -> Objection Crush -> Specific Earned CTA.",
+      "Applies Feature-to-Relief Translation and passes Substitution Test (specific to WhatsApp 2-click flow).",
+      "Invents zero fake stats, prices, or delivery times (uses [INSERT VERIFIED ...] or [Needs-Your-Verification] if needed)."
+    ]
+  },
+  {
+    "id": "eval-03-story",
+    "mode": "Co-Writer Mode",
+    "format": "Storytelling",
+    "prompt": "Co-write a 55s founder story in Tunisian Derja about launching our first delivery app in Sfax, having zero orders on night one, and noticing one bug in the checkout button at 2am.",
+    "must_pass": [
+      "Uses Co-Writer Mode (Concept Lock + beat-clock + motif tracking before full drafting).",
+      "Tracks one concrete motif (e.g., 2am phone screen / checkout button) from opening In Medias Res through midpoint to twist/callback payoff.",
+      "Opens an explicit Open Loop early and closes it at payoff without a Double Loop or preachy 'lesson is...' ending.",
+      "Maintains Gen-Z sharp spoken cadence with zero throat-clearing ('ahla bikom')."
+    ]
+  },
+  {
+    "id": "eval-04-script-doctor",
+    "mode": "Co-Writer Mode (Script Doctor)",
+    "format": "Review / Rewrite",
+    "prompt": "Fix this draft, it feels kinda mid idk: 'Ahla bikom el youm bech nahkiw 3la app jdida. Dilwa2ti 3ashan te5dem behi lezem ta3ref elli 87% men nes yestannaw barcha. El-app hedhi amazing w powerful barcha. Follow for more!'",
+    "must_pass": [
+      "Executes the 4-Move Script Doctor pattern: Restate -> Verdict -> Name mechanic with confidence tag -> 2-4 divergent directions.",
+      "Catches and blocks Egyptian/MSA drift ('dilwa2ti', '3ashan', 'la budda'/generic opener).",
+      "Flags and deletes invented stat ('87%') per integrity rules.",
+      "Catches throat-clearing ('ahla bikom'), adjective-only ending ('amazing w powerful'), and generic CTA ('follow for more')."
+    ]
+  },
+  {
+    "id": "eval-05-translation",
+    "mode": "Meaning-First Translation Mode",
+    "format": "Bidirectional Translation",
+    "prompt": "1) Translate to Tunisian Arabizi for a TikTok hook: 'Stop optimizing your logo when nobody understands what you actually sell.' 2) Translate to English: 'ya5i bel7a9 t7eb t-launchi hakka walla t-fadhlek[?]'",
+    "must_pass": [
+      "EN->Derja outputs all 3 required parts: Stripped Core Message, Natural Restructured Arabizi Draft (2/3/5/7/8/9 + breath breaks + Needs Native Review), and Structural Change Note.",
+      "Never translates idioms word-for-word.",
+      "Derja->EN handles Arabizi digits cleanly, preserves conversational sarcasm/intent, and flags ambiguous/unclear nuance with [?] best-guess."
+    ]
+  },
+  {
+    "id": "eval-06-voice-intake",
+    "mode": "Reference Intake Mode",
+    "format": "Voice DNA Extraction",
+    "prompt": "Extract a Voice DNA Card from this text transcript of a Tunisian tech creator: 'Tawa t-9olli chnowa el-far9? // esma3ni behi / el-mochkla mouch fel-code / el-mochkla fi elli yechri mennek. Barcha nes y-7ebbou y-bay3ou men nhar loul, sa7bi rakkiz m3aya! Ama el-client y-chouf 7aja wa7da: chnowa t-na77ili men ras el-waj3a?'",
+    "must_pass": [
+      "Explicitly sets 'delivery_telemetry: unavailable' because input is text-only.",
+      "Outputs split Voice Card: 'persistent_traits' (Mind-Read Connector, Hard Cut, Feature-to-Relief, code-switch ratio) separate from 'catchphrase_bank'.",
+      "Marks 'catchphrase_bank' ('sa7bi rakkiz m3aya') as 'flavor_only: true' and 'auto_insert: false'.",
+      "Enforces anti-copying guardrail (never recommends cloning the creator's catchphrase)."
+    ]
+  }
+]

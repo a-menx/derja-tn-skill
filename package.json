@@ -1,0 +1,19 @@
+{
+  "name": "derja-tn-skill",
+  "version": "1.0.0",
+  "description": "Production-grade Tunisian Derja (Arabizi) short-form video script & retention co-writer Agent Skill.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/a-menx/derja-tn-skill.git"
+  },
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "build": "node scripts/build-chat-prompt.mjs",
+    "test": "node scripts/validate.mjs && node scripts/build-chat-prompt.mjs --check"
+  }
+}

@@ -1,0 +1,1 @@
+{"id":"pat-001","source_loop":"starter_seed","trigger":"First 3 seconds open with greeting ('ahla bikom') or topic announcement ('el youm bech na7kiw 3la')","rule":"Delete beat 0 preamble; open with 3-Channel Alignment + Context Lean or In Medias Res Entry at second 0.0.","status":"active"}

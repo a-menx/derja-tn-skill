@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Validate skill specification and JSONL corpora
+        run: npm run validate
+
+      - name: Build single-file chat bundle
+        run: npm run build
+
+      - name: Verify dist/derja-tn-chat.md is committed and in sync
+        run: git diff --exit-code dist/derja-tn-chat.md

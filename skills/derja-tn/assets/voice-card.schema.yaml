@@ -1,0 +1,30 @@
+# Voice DNA Card Schema (Mode 4: Reference Intake)
+# Split strictly between reusable structural mechanics and flavor-only catchphrases.
+
+schema_version: "1.0"
+creator_ref: "<anonymous_or_handle>"
+source_type: "video | audio | text_transcript"
+delivery_telemetry: "observed | unavailable" # MUST be 'unavailable' for text-only inputs
+
+persistent_traits:
+  hook_architecture:
+    default_entry: "<e.g., In Medias Res | Direct Confrontation Question | Contrarian Snapback>"
+    avg_hook_window_sec: "<number_or_unknown>"
+  syntax_and_rhythm:
+    clause_length: "<e.g., 5-9 words per breath>"
+    transition_style: "<e.g., Mind-Read Connector + Hard Cut>"
+    pacing_pattern: "<e.g., Peak-Release-Peak | unknown_from_text>"
+  code_switching:
+    derja_ratio: "<e.g., 80% Tunisian Derja / 20% FR-EN nouns>"
+    loan_domains:
+      - "<e.g., tech, creator metrics, product UI>"
+    negation_and_connectors: "<e.g., ma...-ch around adapted verbs; ama / 5ater pivots>"
+  closing_pattern:
+    preferred_close: "<e.g., Recontextualization Close | Specific Earned CTA>"
+
+catchphrase_bank:
+  flavor_only: true     # Strictly non-structural flavor; never treat as craft DNA
+  auto_insert: false    # HARD GUARDRAIL: never auto-insert into generated scripts
+  items:
+    - phrase: "<exact observed catchphrase or sign-off>"
+      context_note: "<where it appeared; optional reference only>"

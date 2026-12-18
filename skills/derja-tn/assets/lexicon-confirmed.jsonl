@@ -1,0 +1,14 @@
+{"id":"lex-001","term":"barcha","gloss":"a lot / very","pos":"adverb","notes":"Core Tunisian intensifier; blocks Moroccan bzaf, Egyptian awi, Levantine ktier.","confirmed_by":"starter_anchor"}
+{"id":"lex-002","term":"tawa","gloss":"now / right now","pos":"adverb","notes":"Core Tunisian temporal marker; blocks Moroccan daba, Egyptian dilwa2ti, Levantine halla2.","confirmed_by":"starter_anchor"}
+{"id":"lex-003","term":"mte3","gloss":"of / belonging to","pos":"particle","notes":"Core Tunisian genitive particle (common fast-speech contraction: ta3); blocks Moroccan dyal and Egyptian bita3.","confirmed_by":"starter_anchor"}
+{"id":"lex-004","term":"bech","gloss":"to / in order to / going to","pos":"particle","notes":"Core Tunisian future & purpose marker; blocks ghadi, ra7, sawfa.","confirmed_by":"starter_anchor"}
+{"id":"lex-005","term":"ama","gloss":"but / however","pos":"conjunction","notes":"Core Tunisian contrast pivot; preferred over bessah or bas.","confirmed_by":"starter_anchor"}
+{"id":"lex-006","term":"mouch","gloss":"not (before nouns, adjectives, participles)","pos":"negation","notes":"Core Tunisian non-verbal negation; blocks Egyptian mish and Levantine mesh.","confirmed_by":"starter_anchor"}
+{"id":"lex-007","term":"chnowa","gloss":"what (masculine / general)","pos":"interrogative","notes":"Core Tunisian interrogative (also chniya for feminine); blocks shu and eyh.","confirmed_by":"starter_anchor"}
+{"id":"lex-008","term":"kifech","gloss":"how","pos":"interrogative","notes":"Core Tunisian manner question; blocks izay and kif.","confirmed_by":"starter_anchor"}
+{"id":"lex-009","term":"3lech","gloss":"why","pos":"interrogative","notes":"Core Tunisian reason question; blocks lesh and leh.","confirmed_by":"starter_anchor"}
+{"id":"lex-010","term":"3la 5ater","gloss":"because / for the sake of","pos":"conjunction","notes":"Core Tunisian causal connector (short form: 5ater); blocks 3ashan and bi-sabab.","confirmed_by":"starter_anchor"}
+{"id":"lex-011","term":"famma","gloss":"there is / there are","pos":"existential","notes":"Core Tunisian existential; negative form is ma fammech.","confirmed_by":"starter_anchor"}
+{"id":"lex-012","term":"zeda","gloss":"also / too","pos":"adverb","notes":"Core Tunisian additive particle; blocks Egyptian bardo and MSA aydhan.","confirmed_by":"starter_anchor"}
+{"id":"lex-013","term":"kima","gloss":"like / as","pos":"preposition","notes":"Core Tunisian comparison marker; blocks zay and mithel.","confirmed_by":"starter_anchor"}
+{"id":"lex-014","term":"hedha","gloss":"this (masculine)","pos":"demonstrative","notes":"Core Tunisian demonstrative (feminine: hedhi, plural: hedhom).","confirmed_by":"starter_anchor"}
