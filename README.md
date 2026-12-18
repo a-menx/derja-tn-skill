@@ -1,3 +1,5 @@
+![Derja-TN Skill — Tunisian Co-Writer Agent Skill](docs/social-preview.png)
+
 # Derja-TN Skill (`a-menx/derja-tn-skill`)
 
 [![CI](https://github.com/a-menx/derja-tn-skill/actions/workflows/ci.yml/badge.svg)](https://github.com/a-menx/derja-tn-skill/actions/workflows/ci.yml)
